@@ -1,0 +1,107 @@
+[
+  {
+    "id": 101,
+    "name": "Стол обеденный \"Классика\"",
+    "price": 590,
+    "image": "images/table-1.jpg",
+    "category": "tables",
+    "inStock": true,
+    "specs": {
+      "size": "120×80 см",
+      "material": "Массив дуба",
+      "shape": "Прямоугольный",
+      "seats": "4-6 человек"
+    },
+    "colors": ["Натуральный", "Венге", "Беленый дуб"],
+    "description": "Прочный стол из массива дерева для кухни или столовой."
+  },
+  {
+    "id": 102,
+    "name": "Стол раздвижной \"Европа\"",
+    "price": 890,
+    "image": "images/table-2.jpg",
+    "category": "tables",
+    "inStock": true,
+    "specs": {
+      "size": "140-180 см",
+      "material": "МДФ + шпон",
+      "shape": "Овальный",
+      "seats": "6-8 человек"
+    },
+    "colors": ["Белый", "Орех"],
+    "description": "Раскладной стол с плавным механизмом трансформации."
+  },
+  {
+    "id": 103,
+    "name": "Стол журнальный \"Лофт\"",
+    "price": 350,
+    "image": "images/table-3.jpg",
+    "category": "tables",
+    "inStock": true,
+    "specs": {
+      "size": "100×60 см",
+      "material": "Металл + дерево",
+      "style": "Индустриальный"
+    },
+    "colors": ["Черный + дерево"],
+    "description": "Стильный журнальный столик в стиле лофт."
+  },
+  {
+    "id": 104,
+    "name": "Стол компьютерный \"Офис\"",
+    "price": 420,
+    "image": "images/table-4.jpg",
+    "category": "tables",
+    "inStock": true,
+    "specs": {
+      "size": "120×60 см",
+      "material": "ЛДСП",
+      "features": "Полка под клавиатуру"
+    },
+    "colors": ["Венге", "Белый", "Дуб"],
+    "description": "Функциональный компьютерный стол с полками."
+  },
+  {
+    "id": 201,
+    "name": "Стул \"Скандинавия\"",
+    "price": 120,
+    "image": "images/chair-1.jpg",
+    "category": "chairs",
+    "inStock": true,
+    "specs": {
+      "material": "Пластик + дерево",
+      "style": "Скандинавский"
+    },
+    "colors": ["Белый", "Серый", "Черный", "Зеленый"],
+    "description": "Популярный дизайнерский стул в скандинавском стиле."
+  },
+  {
+    "id": 202,
+    "name": "Стул мягкий \"Комфорт\"",
+    "price": 180,
+    "image": "images/chair-2.jpg",
+    "category": "chairs",
+    "inStock": true,
+    "specs": {
+      "material": "Массив бука + ткань",
+      "style": "Классический"
+    },
+    "colors": ["Орех", "Светлый дуб"],
+    "description": "Мягкий стул с тканевой обивкой для обеденной зоны."
+  },
+  {
+    "id": 203,
+    "name": "Табурет барный \"Хай-тек\"",
+    "price": 150,
+    "image": "images/chair-3.jpg",
+    "category": "chairs",
+    "inStock": true,
+    "specs": {
+      "material": "Металл + экокожа",
+      "height": "75 см",
+      "mechanism": "Газлифт"
+    },
+    "colors": ["Черный", "Белый", "Красный"],
+    "description": "Регулируемый барный стул для кухонной стойки."
+  }
+]

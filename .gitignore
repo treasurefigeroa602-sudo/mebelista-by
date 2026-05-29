@@ -1,0 +1,7 @@
+.vercel
+images/
+docs/
+*.bak
+*.bak2
+*.bak3
+.agents/

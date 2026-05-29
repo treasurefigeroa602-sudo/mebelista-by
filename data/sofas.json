@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Диван угловой \"Комфорт\"",
+    "price": 1890,
+    "oldPrice": 2220,
+    "discount": 15,
+    "image": "images/sofa-1.jpg",
+    "category": "sofas",
+    "inStock": true,
+    "specs": {
+      "size": "250×180 см",
+      "mechanism": "Дельфин",
+      "material": "Велюр",
+      "sleepingPlace": "200×150 см"
+    },
+    "colors": ["Серый", "Бежевый", "Синий"],
+    "description": "Просторный угловой диван с механизмом трансформации. Идеален для ежедневного сна."
+  },
+  {
+    "id": 2,
+    "name": "Диван прямой \"Модерн\"",
+    "price": 1290,
+    "image": "images/sofa-2.jpg",
+    "category": "sofas",
+    "inStock": true,
+    "specs": {
+      "size": "200×90 см",
+      "mechanism": "Еврокнижка",
+      "material": "Рогожка",
+      "sleepingPlace": "200×140 см"
+    },
+    "colors": ["Серый", "Коричневый"],
+    "description": "Компактный диван для небольших помещений."
+  },
+  {
+    "id": 3,
+    "name": "Диван-кровать \"Практик\"",
+    "price": 890,
+    "image": "images/sofa-3.jpg",
+    "category": "sofas",
+    "inStock": true,
+    "specs": {
+      "size": "190×85 см",
+      "mechanism": "Клик-кляк",
+      "material": "Экокожа",
+      "sleepingPlace": "190×120 см"
+    },
+    "colors": ["Черный", "Белый", "Коричневый"],
+    "description": "Бюджетный вариант для студий и съемных квартир."
+  },
+  {
+    "id": 4,
+    "name": "Диван угловой \"Престиж\"",
+    "price": 2690,
+    "image": "images/sofa-4.jpg",
+    "category": "sofas",
+    "inStock": true,
+    "specs": {
+      "size": "280×200 см",
+      "mechanism": "Аккордеон",
+      "material": "Натуральная кожа",
+      "sleepingPlace": "210×160 см"
+    },
+    "colors": ["Коричневый", "Черный"],
+    "description": "Премиум-класс с натуральной кожей и ортопедическим матрасом."
+  },
+  {
+    "id": 5,
+    "name": "Кресло \"Релакс\"",
+    "price": 690,
+    "image": "images/armchair-1.jpg",
+    "category": "armchairs",
+    "inStock": true,
+    "specs": {
+      "size": "90×85 см",
+      "material": "Велюр",
+      "mechanism": "Качалка"
+    },
+    "colors": ["Серый", "Зеленый", "Бордовый"],
+    "description": "Удобное кресло с функцией качания."
+  },
+  {
+    "id": 6,
+    "name": "Кресло \"Офисное Pro\"",
+    "price": 450,
+    "image": "images/armchair-2.jpg",
+    "category": "armchairs",
+    "inStock": true,
+    "specs": {
+      "size": "60×65 см",
+      "material": "Сетка + экокожа",
+      "mechanism": "Газлифт, наклон"
+    },
+    "colors": ["Черный", "Серый"],
+    "description": "Эргономичное кресло для работы за компьютером."
+  }
+]
